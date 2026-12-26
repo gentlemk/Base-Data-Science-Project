@@ -1,0 +1,57 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 9564 entries, 0 to 9563
+Data columns (total 50 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   rowid              9564 non-null   int64  
+ 1   kepid              9564 non-null   int64  
+ 2   kepoi_name         9564 non-null   str    
+ 3   kepler_name        2294 non-null   str    
+ 4   koi_disposition    9564 non-null   str    
+ 5   koi_pdisposition   9564 non-null   str    
+ 6   koi_score          8054 non-null   float64
+ 7   koi_fpflag_nt      9564 non-null   int64  
+ 8   koi_fpflag_ss      9564 non-null   int64  
+ 9   koi_fpflag_co      9564 non-null   int64  
+ 10  koi_fpflag_ec      9564 non-null   int64  
+ 11  koi_period         9564 non-null   float64
+ 12  koi_period_err1    9110 non-null   float64
+ 13  koi_period_err2    9110 non-null   float64
+ 14  koi_time0bk        9564 non-null   float64
+ 15  koi_time0bk_err1   9110 non-null   float64
+ 16  koi_time0bk_err2   9110 non-null   float64
+ 17  koi_impact         9201 non-null   float64
+ 18  koi_impact_err1    9110 non-null   float64
+ 19  koi_impact_err2    9110 non-null   float64
+ 20  koi_duration       9564 non-null   float64
+ 21  koi_duration_err1  9110 non-null   float64
+ 22  koi_duration_err2  9110 non-null   float64
+ 23  koi_depth          9201 non-null   float64
+ 24  koi_depth_err1     9110 non-null   float64
+ 25  koi_depth_err2     9110 non-null   float64
+ 26  koi_prad           9201 non-null   float64
+ 27  koi_prad_err1      9201 non-null   float64
+ 28  koi_prad_err2      9201 non-null   float64
+ 29  koi_teq            9201 non-null   float64
+ 30  koi_teq_err1       0 non-null      float64
+ 31  koi_teq_err2       0 non-null      float64
+ 32  koi_insol          9243 non-null   float64
+ 33  koi_insol_err1     9243 non-null   float64
+ 34  koi_insol_err2     9243 non-null   float64
+ 35  koi_model_snr      9201 non-null   float64
+ 36  koi_tce_plnt_num   9218 non-null   float64
+ 37  koi_tce_delivname  9218 non-null   str    
+ 38  koi_steff          9201 non-null   float64
+ 39  koi_steff_err1     9096 non-null   float64
+ 40  koi_steff_err2     9081 non-null   float64
+ 41  koi_slogg          9201 non-null   float64
+ 42  koi_slogg_err1     9096 non-null   float64
+ 43  koi_slogg_err2     9096 non-null   float64
+ 44  koi_srad           9201 non-null   float64
+ 45  koi_srad_err1      9096 non-null   float64
+ 46  koi_srad_err2      9096 non-null   float64
+ 47  ra                 9564 non-null   float64
+ 48  dec                9564 non-null   float64
+ 49  koi_kepmag         9563 non-null   float64
+dtypes: float64(39), int64(6), str(5)
+memory usage: 5.8 MB
