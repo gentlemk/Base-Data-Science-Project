@@ -137,7 +137,7 @@ $$P^2 = \frac{4\pi^2a^3}{G(M_{\ast}+M_p)}$$
 
 Если $M_p \ll M_{\ast}$, то
 
-$$P^2 \approx \frac{4\pi^2a^3}{GM_{*}}, \qquad P \propto a^{3/2}\,M_{\ast}^{-1/2}$$
+$$P^2 \approx \frac{4\pi^2a^3}{GM_{\ast}}, \qquad P \propto a^{3/2}\,M_{\ast}^{-1/2}$$
 
 **Вывод:** при одинаковой массе звезды более удалённая планета имеет больший период; при одинаковой орбите период тем меньше, чем массивнее звезда.
 
@@ -271,7 +271,7 @@ $$L_{\ast} = 4\pi R_{\ast}^2\sigma_{SB} T_{eff}^4$$
 
 **Физическая зависимость:**
 
-$$g = \frac{GM_{*}}{R_{\ast}^2}, \qquad \log g = \log_{10}\frac{GM_{*}}{R_{\ast}^2}$$
+$$g = \frac{GM_{\ast}}{R_{\ast}^2}, \qquad \log g = \log_{10}\frac{GM_{\ast}}{R_{\ast}^2}$$
 
 где
 
@@ -298,7 +298,7 @@ $$\rho_{\ast} = \frac{3g}{4\pi G R_{\ast}}$$
 
 **Физическая зависимость:**
 
-$$R_{\ast} = \sqrt{\frac{GM_{*}}{g}}, \qquad R_{\ast} = \sqrt{\frac{L_{\ast}}{4\pi\sigma_{SB} T_{eff}^4}}$$
+$$R_{\ast} = \sqrt{\frac{GM_{\ast}}{g}}, \qquad R_{\ast} = \sqrt{\frac{L_{\ast}}{4\pi\sigma_{SB} T_{eff}^4}}$$
 
 где
 
@@ -493,8 +493,8 @@ $$\text{SNR} \approx \frac{\delta}{\sigma_{\text{CDPP}}}\sqrt{N_{tr}}, \qquad \s
 | `koi_duration` | периода, радиуса и плотности звезды, параметра удара, $k$ | $T_{14} \propto P^{1/3}\rho_{\ast}^{-1/3}\sqrt{(1+k)^2-b^2}$ |
 | `koi_impact` | большой полуоси, наклонения, радиуса звезды | $b = a\cos i/R_{\ast}$ |
 | `koi_steff` | свойства звезды (масса, возраст, состав) | $L_{\ast} = 4\pi R_{\ast}^2\sigma_{SB}T_{eff}^4$ |
-| `koi_slogg` | массы и радиуса звезды | $g = GM_{*}/R_{\ast}^2$ |
-| `koi_srad` | массы и гравитации (или светимости и температуры) звезды | $R_{\ast} = \sqrt{GM_{*}/g}$ |
+| `koi_slogg` | массы и радиуса звезды | $g = GM_{\ast}/R_{\ast}^2$ |
+| `koi_srad` | массы и гравитации (или светимости и температуры) звезды | $R_{\ast} = \sqrt{GM_{\ast}/g}$ |
 | `koi_prad` | отношения радиусов $k$, радиуса звезды | $R_p = kR_{\ast}$ |
 | `koi_insol` | радиуса и температуры звезды, большой полуоси | $S \propto R_{\ast}^2T_{eff}^4a^{-2}$ |
 | `koi_teq` | температуры и радиуса звезды, большой полуоси, альбедо | $T_{eq}=T_{eff}\sqrt{R_{\ast}/(2a)}\,(1-A_B)^{1/4}$ |
